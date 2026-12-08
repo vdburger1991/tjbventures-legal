@@ -4,7 +4,7 @@ title: Privacy Notice
 eyebrow: Privacy
 description: What happens to your information in Rasikh. Your location and your record of practice never leave your device.
 effective: 21 August 2026
-updated: 8 December 2026
+updated: 9 December 2026
 permalink: /rasikh-privacy.html
 ---
 
@@ -21,7 +21,7 @@ Rasikh is made by TJB Ventures FZE, a company registered in Ajman Free Zone, Uni
 - A fixed list of usage events goes to PostHog in the European Union, with your account identifier attached when you are signed in. In the European Economic Area, the United Kingdom, Saudi Arabia and Turkey the app asks you first. You can switch it off. (Section 4)
 - AppsFlyer, in the United States, learns that the app was installed or opened and which link or advertisement led to it. On iPhone, your advertising identifier is included only if you allow tracking when iOS asks; if you do not, AppsFlyer still passes the install or open to Meta and TikTok, with your IDFV and IP address, marked as not opted in to tracking. On Android, your phone's advertising ID is included unless you have deleted it in your phone's settings, and AppsFlyer passes the install or open on to Meta and TikTok. (Section 5)
 - Rasikh Plus is optional. Apple (on iPhone) or Google Play (on Android) takes the payment. RevenueCat, in the United States, holds your account identifier and, if you buy Plus, the purchase record the store sends it. If usage analytics are on, RevenueCat also tells Meta when you start a free trial or pay, so Meta can measure our advertisements. (Section 6)
-- Kit, in the United States, holds your email address only if you subscribe to email updates. (Section 7)
+- Kit, in the United States, holds your email address only if you say yes to email from us. (Section 7)
 - If you send feedback from the app, Supabase stores your message with your account, in India. (Section 8)
 
 | Information | Where it is processed | Why | Legal basis | Kept for |
@@ -31,7 +31,7 @@ Rasikh is made by TJB Ventures FZE, a company registered in Ajman Free Zone, Uni
 | A fixed list of usage events (which screens you opened and for how long, which features you used, the steps of setup and of the Plus screen) with your account identifier attached when you are signed in | PostHog, our analytics provider (European Union) | To see which parts of the app are used and where people get stuck | Your consent (Articles 6(1)(a) and 9(2)(a)) | 12 months |
 | That the app was installed or opened. On iPhone, the device identifier iOS gives our app (the IDFV), and, only if you allow it when asked, your advertising identifier (the IDFA); without it, your IP address and IDFV still go on to Meta and TikTok, marked as not opted in to tracking. On Android, your phone's advertising ID unless you have deleted it, and an identifier AppsFlyer creates for the installation | AppsFlyer, our attribution provider (United States), which passes install and open events to Meta and TikTok | To learn which advertisement or link brought you to the app, and to open the right screen when you follow a link | Your consent (Article 6(1)(a)) | Up to 12 months |
 | Your account identifier and, if you buy Rasikh Plus, the purchase record from Apple or Google Play: the product, its price and currency, the dates, the subscription status and the store's transaction identifiers | RevenueCat, our subscription provider (United States), which passes free trials and first payments to Meta if usage analytics are on | To unlock Plus, and to count purchases in aggregate, such as how many free trials become subscriptions. If usage analytics are on, to let Meta measure our advertisements | Providing what you bought (Article 6(1)(b)), and your explicit consent when you created the account (Article 9(2)(a)); for the part sent to Meta, your consent (Article 6(1)(a)) | As long as the record exists at RevenueCat. Deleting your account does not remove it; write to us and we will (section 11) |
-| Your email address, if you subscribe to email updates | Kit, our mailing provider (United States) | To send you occasional updates about the app | Your consent | While you are subscribed |
+| Your account's email address, labelled with your language and where in the app you said yes, if you say yes to email from us | Kit, our mailing provider (United States) | To email you before Ramadan, and to send occasional Rasikh news and Rasikh Plus offers | Your consent | While you are subscribed |
 | Feedback you send from the app: your message, your answers, and whether we may reply, with your account identifier | Supabase, our sign-in provider (India) | To read what you tell us and improve the app, and to reply if you asked us to | Your consent, given by sending it (Articles 6(1)(a) and 9(2)(a)) | 24 months, or until you delete your account |
 
 We make no automated decisions about you and we do not profile you. Streaks and statistics shown in the app are calculated on your phone, from what you entered, for you alone.
@@ -60,7 +60,7 @@ Rasikh requires an account. After you have chosen your location, calculation met
 
 **How you sign in.** With an email address and a password, or with Sign in with Apple on iPhone or your Google account on Android. If you use Sign in with Apple and choose to hide your email address, Apple gives us a relay address and we never see your real one. If you sign in with Google, Google gives us your email address and your name.
 
-**What the account holds.** Supabase, our sign-in provider, stores your login: your email address, your password in hashed form (we cannot read it), and the link to your Apple ID or Google account if you used one. Alongside it we keep one record with five fields: a random account identifier, your email address, the date the account was created, your name if Apple or Google supplied one when you first signed in, and, if Rasikh has shown you its one-time offer after a free trial ended, the date it was shown, so that it is never shown to you twice. Signing up with an email address gives us no name. Feedback you send is kept with the account (section 8). There is no table for prayers, tasbīḥ counts, locations, settings or reading history.
+**What the account holds.** Supabase, our sign-in provider, stores your login: your email address, your password in hashed form (we cannot read it), and the link to your Apple ID or Google account if you used one. Alongside it we keep one record with these fields: a random account identifier, your email address, the date the account was created, your name if Apple or Google supplied one when you first signed in, and, if Rasikh has shown you its one-time offer after a free trial ended, the date it was shown, so that it is never shown to you twice; and your answer to the email question, with its date, where in the app you gave it and the app's language (section 7). Signing up with an email address gives us no name. Feedback you send is kept with the account (section 8). There is no table for prayers, tasbīḥ counts, locations, settings or reading history.
 
 **Who can read it.** The database enforces that a signed-in person can read and change only their own record. The key inside the app cannot reach anyone else's.
 
@@ -100,6 +100,7 @@ Rasikh sends a fixed list of usage events to PostHog, our analytics provider, ho
 - on iPhone, Apple's sheet for redeeming a code was opened, and whether from the Plus screen or from Settings. Apple does not tell us whether a code was then redeemed;
 - the first-week card: which item was shown, tapped or done, and whether you hid the card;
 - you sent feedback: from where, your answer to the Plus question, and whether you wrote a message. Never the message itself;
+- we asked whether you want email from us, and where in the app; and whether you answered yes or no, there or with the switch in Settings. Never your email address;
 - on iPhone, we asked iOS whether to show its rating window, and at which moment. Apple decides whether it appears, and never tells us whether or how you rated.
 
 **What is attached to each event.** The kind of device, the iOS or Android version, the app version and your language setting, added by PostHog's software, and whether the app came from the App Store, TestFlight, Google Play or another source, such as a developer build. PostHog also records when the app was installed, opened, sent to the background or updated. If you are signed in, your account identifier is attached so that your sessions are recognised as one person's, together with a few settings: your country setting, your calculation method, your notification mode, whether notifications are allowed, your Rasikh Plus status, which Rasikh widget types are installed, whether the daily reminders are on, whether your country is one where the app asks first, and whether the account belongs to our own team (worked out on your phone from the email address, which is never sent). If you are not signed in, PostHog assigns a random identifier. We have told PostHog not to derive a location from your IP address. On iPhone, the Rasikh Plus screen opening, a finished Plus purchase, the answer to "What stopped you?" and the one-time offer after a free trial also carry your App Store country: the country of the App Store your Apple Account uses, not where you are. On Android, the Rasikh Plus screen opening, a finished Plus purchase and the answer to "What stopped you?" also carry your Google Play country: the country Google Play uses for your Google account, not where you are. On iPhone, the Rasikh Plus screen opening, a tap on its button, a finished Plus purchase and a change in a Plus free trial also carry one word, worked out on your phone from what AppsFlyer reports, for how the app was installed: without an advertisement or link, Meta, Apple Search Ads, TikTok, Google, our own social profiles, another source, or unknown. Never the campaign, the advertisement or any identifier.
@@ -172,9 +173,11 @@ Rasikh Plus is an optional paid tier. Everything that was free stays free: praye
 
 ## 7. Email updates
 
-Settings has an optional "Email updates" screen. Nothing is sent until you type your address and tap Subscribe. What is sent is your email address and nothing else. It goes to Kit, our mailing provider in the United States, which also sees your IP address at that moment, as any server does. Kit may use your address only to send the updates we write. The app works the same whether or not you subscribe.
+After you sign in, Rasikh asks whether you want email from us: a reminder before Ramadan with its expected start date, occasional Rasikh news, and Rasikh Plus offers. You can answer "Yes, email me" or "Not now". If you close the question without answering, the app asks one more time on a later launch, and closing it again counts as "Not now"; it never asks more than twice. You can change your answer at any time with the switch in Settings, under About: "Email updates". The app works the same whichever you choose.
 
-Every email has an unsubscribe link. Unsubscribing stops the emails immediately, but your address remains stored at Kit until we instruct otherwise. If you want it erased, write to us (section 13) and we will have Kit delete it. We review the list once a year and delete any address that has not opened an email from us in 24 months.
+The app sends our server your answer, the app's language and where in the app you answered. It never sends an email address. The server, at Supabase in India, keeps your answer with your account, with its date, where you gave it and the language. If you said yes, the server then sends Kit, our mailing provider in the United States, your account's email address, labelled with your language and where you said yes. If you hid your address with Sign in with Apple, this is the relay address Apple gave us. The app itself never contacts Kit. Kit may use your address only to send the emails we write.
+
+We send these emails only if you said yes. When you answer "Not now" or turn the switch off, the server records it and asks Kit to unsubscribe your address if it is on the list; Kit receives the address to look it up, and this does not add it to the list. The unsubscribe link in every email also stops the emails at once, but it does not change the switch in the app. After you unsubscribe, your address remains stored at Kit, marked as unsubscribed, until we instruct otherwise. If you want it erased, write to us (section 13) and we will have Kit delete it. Deleting your Rasikh account deletes your answer, but not your address at Kit; write to us to have that removed too. We review the list once a year and delete any address that has not opened an email from us in 24 months.
 
 ## 8. Feedback and ratings
 
@@ -221,7 +224,7 @@ We may disclose personal data where the law requires it or to establish or defen
 
 **Usage events without an account.** Events recorded before you signed in are attached to a random identifier we cannot connect to you. Write to us and we will tell you what can and cannot be found.
 
-**The email list.** Use the unsubscribe link, or write to us to have your address erased (section 7).
+**The email list.** Turn off the switch in Settings, under About: "Email updates", or use the unsubscribe link. To have your address erased, write to us (section 7).
 
 ## 12. Security
 
@@ -249,7 +252,7 @@ You may have the right to access your personal data, correct it, erase it, restr
 
 ## 14. Retention
 
-On your phone: until you delete it or remove the app. Your account: until you delete it. Usage events: 12 months. Attribution records: up to 12 months from the install. Feedback: 24 months, or until you delete your account. Purchase records at RevenueCat: until you ask us to delete them (section 6). The email list: while you are subscribed, with inactive addresses deleted after 24 months. We keep a record of the fact and date of your consent for as long as we hold the data it covers and for one year afterwards.
+On your phone: until you delete it or remove the app. Your account: until you delete it. Usage events: 12 months. Attribution records: up to 12 months from the install. Feedback: 24 months, or until you delete your account. Purchase records at RevenueCat: until you ask us to delete them (section 6). The email list: while you are subscribed, with inactive addresses deleted after 24 months. Your answer to the email question is kept with your account and deleted at once when you delete the account. An address already on the Kit list stays there until you unsubscribe with the link in any email or, while you still have the account, with the Settings switch, or until you ask us to remove it (section 7).
 
 ## 15. Children
 
