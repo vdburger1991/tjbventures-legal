@@ -12,7 +12,8 @@ Rasikh is made by TJB Ventures FZE. This page is for anyone with a Rasikh accoun
 
 Open Rasikh, then **Settings**, then **Account**, then **Delete account**, and confirm. Your login, your account
 record and any feedback you sent are deleted at once, with no waiting period. The app also asks PostHog to
-delete the usage events attached to your account and AppsFlyer to delete what it holds for your device.
+delete the usage events attached to your account and AppsFlyer to delete what it holds for your device. If you
+had said yes to email from us, it also asks Kit, our mailing provider, to unsubscribe your address.
 
 ## Without the app
 
@@ -31,6 +32,8 @@ that nobody else can delete your account. We delete it within one month and tell
   honour a subscription. Ask us in the same email and we will have RevenueCat delete it. A subscription
   itself is cancelled in Google Play (or, for one bought on iPhone, through Apple); deleting the account does
   not cancel it.
+- **Your address at Kit**, if you had said yes to email from us, is unsubscribed but stays stored there, marked
+  as unsubscribed. Ask us in the same email and we will have Kit delete it.
 - **Kept by law or by the store:** Google and Apple keep their own record of a purchase under their privacy
   policies.
 
