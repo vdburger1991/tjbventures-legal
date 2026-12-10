@@ -4,7 +4,7 @@ title: Privacy Notice
 eyebrow: Privacy
 description: What happens to your information in Rasikh. Your location and your record of practice never leave your device.
 effective: 21 August 2026
-updated: 9 December 2026
+updated: 10 December 2026
 permalink: /rasikh-privacy.html
 ---
 
@@ -135,7 +135,7 @@ Rasikh uses AppsFlyer for two things: opening the right screen when you follow a
 
 **Clipboard.** AppsFlyer's clipboard-based link matching is switched off. Rasikh does not read your clipboard.
 
-**Meta's app-events software.** Rasikh also contains Meta's own measurement software, because Meta requires it to measure app advertisements. It starts at the same moment as AppsFlyer and never before, and sends Meta that the app was installed and opened, with basic device information and your IP address; on iPhone, your advertising identifier only if you allowed tracking, and on Android, your phone's advertising ID unless you have deleted it. On iPhone, when you tap the button to buy a Rasikh Plus plan, it also tells Meta that a checkout started and which kind of plan it was (yearly, pay once or monthly), under the same conditions; never the price, the product or your account identifier. It does not report purchases; RevenueCat does that (section 6). It never receives your coordinates, your record of practice, your tasbīḥ counts, your email address or anything you read.
+**Meta's app-events software.** Rasikh also contains Meta's own measurement software, because Meta requires it to measure app advertisements. It starts at the same moment as AppsFlyer and never before, and sends Meta that the app was installed and opened, with basic device information and your IP address; on iPhone, your advertising identifier only if you allowed tracking, and on Android, your phone's advertising ID unless you have deleted it. When you tap the button to buy a Rasikh Plus plan, it also tells Meta that a checkout started and which kind of plan it was (yearly, pay once or monthly), under the same conditions; never the price, the product or your account identifier. It does not report purchases; RevenueCat does that (section 6). It never receives your coordinates, your record of practice, your tasbīḥ counts, your email address or anything you read.
 
 **Switching it off.** The "Share usage analytics" switch in Settings also covers attribution: with it off, neither AppsFlyer nor Meta's software is started at all, and RevenueCat is not given Meta's identifier for your phone (section 6). On iPhone, iOS's tracking question covers the advertising identifier separately. On Android, with the switch off, neither reads your advertising ID.
 
