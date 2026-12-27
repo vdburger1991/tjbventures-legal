@@ -88,7 +88,7 @@ Rasikh sends a fixed list of usage events to PostHog, our analytics provider, ho
 - the app was opened for the first time, and setup finished;
 - a setup screen came into view, and which one, from a fixed set of names; and, once, how setup ended: whether you allowed location or chose a city, whether you allowed notifications, and whether the ringer step was shown;
 - you agreed to share usage data;
-- the sign-in screen came into view, and which sign-in method you tapped; you signed in, and by which method; you signed out;
+- the sign-in screen came into view, and which sign-in method you tapped; you signed in, and by which method; a sign-in did not finish, by which method, and whether it was cancelled, had wrong details, found no account, could not connect or failed for another reason, never your email address or the error's text; you signed out;
 - what you answered when iOS or Android asked about notifications, and whether that permission later changed;
 - on iPhone, what you answered when iOS asked about tracking (Android asks no such question);
 - you chose a city by hand, recorded as a two-letter country code;
